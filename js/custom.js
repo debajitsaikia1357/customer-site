@@ -76,4 +76,129 @@ document.addEventListener('DOMContentLoaded', function () {
     }
   });
 
+  /* ---- Continuous Infinite Testimonials Carousel ---- */
+  (function initTestimonialsCarousel() {
+    var track = document.getElementById('hrgTestimonialTrack');
+    var outer = document.getElementById('hrgCarouselOuter');
+    var prevBtn = document.getElementById('hrgTestimonialPrev');
+    var nextBtn = document.getElementById('hrgTestimonialNext');
+    var topPrevBtn = document.getElementById('hrgTestimonialTopPrev');
+    var topNextBtn = document.getElementById('hrgTestimonialTopNext');
+
+    if (!track || !outer) return;
+
+    var isPaused = false;
+    var isManualScrolling = false;
+    var currentX = 0;
+    var speed = 0.7; // pixels per frame for smooth continuous glide
+    var singleSetWidth = 0;
+    var cardStep = 0;
+    var totalOriginalItems = 5;
+    var animId = null;
+
+    function recalcDimensions() {
+      if (!track.children || track.children.length < 2) return;
+      var first = track.children[0];
+      var second = track.children[1];
+      var step = second.offsetLeft - first.offsetLeft;
+      if (step > 0) {
+        cardStep = step;
+      } else {
+        cardStep = first.offsetWidth + 24;
+      }
+      singleSetWidth = cardStep * totalOriginalItems;
+    }
+
+    // Initial recalculations after layout and image settling
+    recalcDimensions();
+    setTimeout(recalcDimensions, 150);
+    setTimeout(recalcDimensions, 600);
+
+    window.addEventListener('resize', recalcDimensions, { passive: true });
+
+    // Continuous GPU-accelerated requestAnimationFrame loop
+    function loop() {
+      if (!isPaused && !isManualScrolling) {
+        currentX += speed;
+        if (singleSetWidth > 0 && currentX >= singleSetWidth) {
+          currentX -= singleSetWidth;
+        }
+        track.style.transform = 'translate3d(-' + currentX + 'px, 0, 0)';
+      }
+      animId = requestAnimationFrame(loop);
+    }
+    animId = requestAnimationFrame(loop);
+
+    // Hover & touch pause / resume
+    outer.addEventListener('mouseenter', function () { isPaused = true; });
+    outer.addEventListener('mouseleave', function () { isPaused = false; });
+    outer.addEventListener('touchstart', function () { isPaused = true; }, { passive: true });
+    outer.addEventListener('touchend', function () { isPaused = false; }, { passive: true });
+
+    // Smooth manual step with cubic ease-out
+    function manualStep(direction) {
+      if (isManualScrolling) return;
+      if (cardStep <= 0) recalcDimensions();
+      if (cardStep <= 0) return;
+
+      isManualScrolling = true;
+      var startX = currentX;
+      var delta = direction * cardStep;
+      var duration = 400; // ms
+      var startTime = null;
+
+      function animate(time) {
+        if (!startTime) startTime = time;
+        var elapsed = time - startTime;
+        var progress = Math.min(elapsed / duration, 1);
+        var ease = 1 - Math.pow(1 - progress, 3); // cubic ease-out
+
+        var nextX = startX + delta * ease;
+
+        if (singleSetWidth > 0) {
+          if (nextX >= singleSetWidth) {
+            nextX -= singleSetWidth;
+          } else if (nextX < 0) {
+            nextX += singleSetWidth;
+          }
+        }
+
+        currentX = nextX;
+        track.style.transform = 'translate3d(-' + currentX + 'px, 0, 0)';
+
+        if (progress < 1) {
+          requestAnimationFrame(animate);
+        } else {
+          isManualScrolling = false;
+        }
+      }
+
+      requestAnimationFrame(animate);
+    }
+
+    if (prevBtn) {
+      prevBtn.addEventListener('click', function (e) {
+        e.preventDefault();
+        manualStep(-1);
+      });
+    }
+    if (nextBtn) {
+      nextBtn.addEventListener('click', function (e) {
+        e.preventDefault();
+        manualStep(1);
+      });
+    }
+    if (topPrevBtn) {
+      topPrevBtn.addEventListener('click', function (e) {
+        e.preventDefault();
+        manualStep(-1);
+      });
+    }
+    if (topNextBtn) {
+      topNextBtn.addEventListener('click', function (e) {
+        e.preventDefault();
+        manualStep(1);
+      });
+    }
+  })();
 });

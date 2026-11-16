@@ -318,90 +318,674 @@
   </section>
 
   <!-- ========================
-       TESTIMONIALS
+       TESTIMONIALS & CLIENT SUCCESS
        ======================== -->
-  <section class="section-pad">
+  <section class="section-pad hrg-testimonials-section" id="testimonials">
     <div class="container">
+      <!-- Section Header -->
       <div class="text-center mb-5 reveal">
-        <span class="section-label"><i class="fa-solid fa-comment-dots me-1"></i> What People Say</span>
-        <h2 class="section-title">Trusted by HR Teams</h2>
+        <span class="section-label"><i class="fa-solid fa-star me-1 text-warning"></i> Customer Success Stories</span>
+        <h2 class="section-title">Trusted by Modern People &amp; HR Leaders</h2>
+        <p class="section-subtitle mx-auto" style="max-width: 680px;">
+          Discover how progressive enterprises and fast-growing teams use HRGenX to eliminate manual HR administrative chaos, streamline attendance &amp; payroll, and empower thousands of employees.
+        </p>
       </div>
-      <div id="testimonialCarousel" class="carousel slide reveal" data-bs-ride="carousel" data-bs-interval="5000">
-        <div class="carousel-inner">
 
-          <div class="carousel-item active">
-            <div class="row g-4">
-              <div class="col-md-6">
-                <div class="testimonial-card">
-                  <div class="t-quote">"</div>
-                  <p class="t-text">What we like about HRGenX is having employee information and HR processes organized
-                    on a single platform. It gives our HR team better visibility and helps us spend less time on
-                    repetitive administrative work.</p>
-                  <div class="t-author">
-                    <img src="images/client3.jpg" alt="Vijay Purohit" class="t-avatar">
-                    <div>
-                      <div class="t-name">Vijay Purohit</div>
-                      <div class="t-role">Head of HR, VWork EMC Solutions</div>
+      <!-- Trust Metrics Bar -->
+      <div class="hrg-stats-bar mb-5 reveal">
+        <div class="row text-center g-3 align-items-center">
+          <div class="col-6 col-md-3">
+            <div class="hrg-stat-num text-primary">70%</div>
+            <div class="hrg-stat-lbl">Faster Payroll Processing</div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="hrg-stat-num text-purple">4x</div>
+            <div class="hrg-stat-lbl">Faster Pre-boarding Turnaround</div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="hrg-stat-num text-success">92%</div>
+            <div class="hrg-stat-lbl">Self-Service Portal Adoption</div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="hrg-stat-num text-info">38%</div>
+            <div class="hrg-stat-lbl">Boost in 90-Day Retention</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Client Logo Trust Row -->
+      <div class="text-center mb-5 reveal">
+        <p class="hrg-trust-subtitle text-uppercase font-weight-bold mb-3">Powering Enterprise HR Operations For Leading Organizations</p>
+        <div class="hrg-brand-logos-row">
+          <div class="hrg-brand-logo-card" title="Borgos Technologies">
+            <img src="images/clients/borgos.png" alt="Borgos Technologies" class="hrg-brand-img">
+          </div>
+          <div class="hrg-brand-logo-card" title="VWork Solutions">
+            <img src="images/clients/vwork.png" alt="VWork Solutions" class="hrg-brand-img">
+          </div>
+          <div class="hrg-brand-logo-card" title="AntraHQ">
+            <img src="images/clients/antrahq.png" alt="AntraHQ" class="hrg-brand-img">
+          </div>
+          <div class="hrg-brand-logo-card" title="AppScaleX">
+            <img src="images/clients/appscalex.png" alt="AppScaleX" class="hrg-brand-img">
+          </div>
+          <div class="hrg-brand-logo-card" title="octoberai">
+            <img src="images/clients/octoberai.png" alt="octoberai" class="hrg-brand-img">
+          </div>
+        </div>
+      </div>
+
+      <!-- Carousel Top Status & Manual Navigation Controls -->
+      <div class="d-flex justify-content-between align-items-center mb-3 px-1 reveal">
+        <div class="d-flex align-items-center">
+          <span class="hrg-stream-badge">
+            <i class="fa-solid fa-sync fa-spin me-1 text-primary"></i> Continuous Stream
+          </span>
+          <span class="text-muted small ms-3 d-none d-md-inline" style="font-size: 0.8125rem;">
+            Hover any card to pause &bull; Auto-scrolls right to left
+          </span>
+        </div>
+        <div class="d-flex align-items-center">
+          <button type="button" class="btn-carousel-nav me-2" id="hrgTestimonialTopPrev" aria-label="Previous testimonial" title="Previous testimonial">
+            <i class="fa-solid fa-chevron-left"></i>
+          </button>
+          <button type="button" class="btn-carousel-nav" id="hrgTestimonialTopNext" aria-label="Next testimonial" title="Next testimonial">
+            <i class="fa-solid fa-chevron-right"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Continuous Infinite Testimonials Carousel Wrapper -->
+      <div class="position-relative hrg-carousel-outer mb-5 reveal" id="hrgCarouselOuter">
+        <!-- Floating Left Arrow -->
+        <button type="button" class="hrg-float-arrow hrg-arrow-prev" id="hrgTestimonialPrev" aria-label="Previous testimonial" title="Previous testimonial">
+          <i class="fa-solid fa-chevron-left"></i>
+        </button>
+
+        <!-- Viewport Window -->
+        <div class="hrg-testimonials-viewport" id="hrgTestimonialViewport">
+          <div class="hrg-testimonials-track" id="hrgTestimonialTrack">
+
+            <!-- SET 1 -->
+            <!-- Testimonial 1: Borgos Technologies -->
+            <div class="hrg-carousel-item">
+              <div class="hrg-testimonial-card">
+                <div>
+                  <div class="d-flex justify-content-between align-items-center mb-3">
+                    <div class="hrg-client-logo-pill">
+                      <img src="images/clients/borgos.png" alt="Borgos Technologies" class="hrg-client-img">
+                    </div>
+                    <div class="text-warning small" aria-label="5 out of 5 stars">
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
                     </div>
                   </div>
+                  <div class="mb-3">
+                    <span class="hrg-metric-pill purple">
+                      <i class="fa-solid fa-bolt me-1"></i> 70% Faster Payroll &amp; Attendance Cycle
+                    </span>
+                  </div>
+                  <p class="hrg-quote-text">
+                    "HRGenX completely transformed our payroll and attendance operations. Processing monthly payroll for our 1,200+ distributed team used to take 5 full days of manual leave calculations, biometric syncing, and tax adjustments. With HRGenX's automated attendance-to-payroll pipeline, our entire cycle is completed error-free in just 3 hours. It has eliminated payroll grievances entirely."
+                  </p>
                 </div>
-              </div>
-              <div class="col-md-6">
-                <div class="testimonial-card">
-                  <div class="t-quote">"</div>
-                  <p class="t-text">The AI-powered analytics changed how we think about retention. We can now see
-                    warning signs weeks before someone resigns — and actually do something about it.</p>
-                  <div class="t-author">
-                    <img src="images/client1.jpg" alt="Vinay Rajpal" class="t-avatar">
-                    <div>
-                      <div class="t-name">Vinay Rajpal</div>
-                      <div class="t-role">CHRO, ScaleWorks Inc.</div>
+                <div class="d-flex align-items-center pt-3 border-top mt-auto" style="border-color: #f1f5f9 !important;">
+                  <div class="hrg-author-avatar gradient-1 me-3">SD</div>
+                  <div>
+                    <div class="hrg-author-name">Sunita Deshmukh</div>
+                    <div class="hrg-author-role">Chief Human Resources Officer (CHRO)</div>
+                    <div class="hrg-author-company">
+                      <i class="fa-solid fa-circle-check text-success me-1"></i> Borgos Technologies
                     </div>
                   </div>
                 </div>
               </div>
             </div>
-          </div>
 
-          <div class="carousel-item">
-            <div class="row g-4">
-              <div class="col-md-6">
-                <div class="testimonial-card">
-                  <div class="t-quote">"</div>
-                  <p class="t-text">What we like about HRGenX is having employee information and HR processes organized
-                    on a single platform. It gives our HR team better visibility and helps us spend less time on
-                    repetitive administrative work.</p>
-                  <div class="t-author">
-                    <img src="images/client3.jpg" alt="Vijay Purohit" class="t-avatar">
-                    <div>
-                      <div class="t-name">Vijay Purohit</div>
-                      <div class="t-role">Head of HR, VWork EMC Solutions</div>
+            <!-- Testimonial 2: VWork Solutions -->
+            <div class="hrg-carousel-item">
+              <div class="hrg-testimonial-card">
+                <div>
+                  <div class="d-flex justify-content-between align-items-center mb-3">
+                    <div class="hrg-client-logo-pill">
+                      <img src="images/clients/vwork.png" alt="VWork Solutions" class="hrg-client-img">
+                    </div>
+                    <div class="text-warning small" aria-label="5 out of 5 stars">
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
                     </div>
                   </div>
+                  <div class="mb-3">
+                    <span class="hrg-metric-pill emerald">
+                      <i class="fa-solid fa-rocket me-1"></i> 4x Faster Digital Onboarding
+                    </span>
+                  </div>
+                  <p class="hrg-quote-text">
+                    "New hire engagement starts the moment an offer letter is signed. HRGenX's automated pre-boarding portal allows candidates to complete digital signatures, document verification, and asset requests before day one. Our onboarding turnaround went from weeks of paper chasing to a flawless digital experience, boosting our 90-day new hire retention by 38%."
+                  </p>
                 </div>
-              </div>
-              <div class="col-md-6">
-                <div class="testimonial-card">
-                  <div class="t-quote">"</div>
-                  <p class="t-text">The AI-powered analytics changed how we think about retention. We can now see
-                    warning signs weeks before someone resigns — and actually do something about it.</p>
-                  <div class="t-author">
-                    <img src="images/client1.jpg" alt="Vinay Rajpal" class="t-avatar">
-                    <div>
-                      <div class="t-name">Vinay Rajpal</div>
-                      <div class="t-role">CHRO, ScaleWorks Inc.</div>
+                <div class="d-flex align-items-center pt-3 border-top mt-auto" style="border-color: #f1f5f9 !important;">
+                  <div class="hrg-author-avatar gradient-2 me-3">KK</div>
+                  <div>
+                    <div class="hrg-author-name">Kavita Krishnan</div>
+                    <div class="hrg-author-role">Head of People &amp; Culture</div>
+                    <div class="hrg-author-company">
+                      <i class="fa-solid fa-circle-check text-success me-1"></i> VWork Solutions
                     </div>
                   </div>
                 </div>
               </div>
             </div>
-          </div>
 
+            <!-- Testimonial 3: AntraHQ -->
+            <div class="hrg-carousel-item">
+              <div class="hrg-testimonial-card">
+                <div>
+                  <div class="d-flex justify-content-between align-items-center mb-3">
+                    <div class="hrg-client-logo-pill">
+                      <img src="images/clients/antrahq.png" alt="AntraHQ" class="hrg-client-img">
+                    </div>
+                    <div class="text-warning small" aria-label="5 out of 5 stars">
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                    </div>
+                  </div>
+                  <div class="mb-3">
+                    <span class="hrg-metric-pill cyan">
+                      <i class="fa-solid fa-bullseye me-1"></i> 85% Review Turnaround &amp; Alignment
+                    </span>
+                  </div>
+                  <p class="hrg-quote-text">
+                    "Annual appraisals used to be dreaded administrative marathons. With HRGenX, our performance reviews shifted to continuous check-ins, automated 360-degree feedback, and real-time OKR tracking. Managers complete reviews on time, employees have transparent career progression paths, and HR gets clear talent readiness heatmaps across departments."
+                  </p>
+                </div>
+                <div class="d-flex align-items-center pt-3 border-top mt-auto" style="border-color: #f1f5f9 !important;">
+                  <div class="hrg-author-avatar gradient-3 me-3">RN</div>
+                  <div>
+                    <div class="hrg-author-name">Rohan Nambiar</div>
+                    <div class="hrg-author-role">Director of Talent &amp; HR Operations</div>
+                    <div class="hrg-author-company">
+                      <i class="fa-solid fa-circle-check text-success me-1"></i> AntraHQ
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Testimonial 4: AppScaleX -->
+            <div class="hrg-carousel-item">
+              <div class="hrg-testimonial-card">
+                <div>
+                  <div class="d-flex justify-content-between align-items-center mb-3">
+                    <div class="hrg-client-logo-pill">
+                      <img src="images/clients/appscalex.png" alt="AppScaleX" class="hrg-client-img">
+                    </div>
+                    <div class="text-warning small" aria-label="5 out of 5 stars">
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                    </div>
+                  </div>
+                  <div class="mb-3">
+                    <span class="hrg-metric-pill blue">
+                      <i class="fa-solid fa-lightbulb me-1"></i> 92% Self-Service Portal Adoption
+                    </span>
+                  </div>
+                  <p class="hrg-quote-text">
+                    "Scaling a high-growth tech enterprise requires an HR system that doesn't slow people down. HRGenX's intuitive self-service portal, automated HR reminders, and mobile attendance empower our workforce to resolve leave, claims, and tax queries independently. It reduced repetitive HR helpdesk tickets by 65%, freeing our team to focus on strategic talent initiatives."
+                  </p>
+                </div>
+                <div class="d-flex align-items-center pt-3 border-top mt-auto" style="border-color: #f1f5f9 !important;">
+                  <div class="hrg-author-avatar gradient-4 me-3">MS</div>
+                  <div>
+                    <div class="hrg-author-name">Meera Subramanian</div>
+                    <div class="hrg-author-role">VP of Human Capital &amp; Experience</div>
+                    <div class="hrg-author-company">
+                      <i class="fa-solid fa-circle-check text-success me-1"></i> AppScaleX
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Testimonial 5: octoberai -->
+            <div class="hrg-carousel-item">
+              <div class="hrg-testimonial-card">
+                <div>
+                  <div class="d-flex justify-content-between align-items-center mb-3">
+                    <div class="hrg-client-logo-pill">
+                      <img src="images/clients/octoberai.png" alt="octoberai" class="hrg-client-img">
+                    </div>
+                    <div class="text-warning small" aria-label="5 out of 5 stars">
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                    </div>
+                  </div>
+                  <div class="mb-3">
+                    <span class="hrg-metric-pill amber">
+                      <i class="fa-solid fa-chart-line me-1"></i> 3x Better Retention Prediction with AI
+                    </span>
+                  </div>
+                  <p class="hrg-quote-text">
+                    "HRGenX's embedded AI analytics revolutionized our workforce planning. We can detect early attrition signals, burnout indicators, and compensation disparities months before they affect team morale. Having real-time organizational health intelligence on a single glass pane enables us to make proactive, data-backed talent decisions daily."
+                  </p>
+                </div>
+                <div class="d-flex align-items-center pt-3 border-top mt-auto" style="border-color: #f1f5f9 !important;">
+                  <div class="hrg-author-avatar gradient-5 me-3">VS</div>
+                  <div>
+                    <div class="hrg-author-name">Dr. Vikramaditya Sen</div>
+                    <div class="hrg-author-role">Chief People Officer (CPO)</div>
+                    <div class="hrg-author-company">
+                      <i class="fa-solid fa-circle-check text-success me-1"></i> octoberai
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- SET 2 (DUPLICATE FOR SEAMLESS INFINITE LOOP) -->
+            <!-- Testimonial 1: Borgos Technologies -->
+            <div class="hrg-carousel-item">
+              <div class="hrg-testimonial-card">
+                <div>
+                  <div class="d-flex justify-content-between align-items-center mb-3">
+                    <div class="hrg-client-logo-pill">
+                      <img src="images/clients/borgos.png" alt="Borgos Technologies" class="hrg-client-img">
+                    </div>
+                    <div class="text-warning small" aria-label="5 out of 5 stars">
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                    </div>
+                  </div>
+                  <div class="mb-3">
+                    <span class="hrg-metric-pill purple">
+                      <i class="fa-solid fa-bolt me-1"></i> 70% Faster Payroll &amp; Attendance Cycle
+                    </span>
+                  </div>
+                  <p class="hrg-quote-text">
+                    "HRGenX completely transformed our payroll and attendance operations. Processing monthly payroll for our 1,200+ distributed team used to take 5 full days of manual leave calculations, biometric syncing, and tax adjustments. With HRGenX's automated attendance-to-payroll pipeline, our entire cycle is completed error-free in just 3 hours. It has eliminated payroll grievances entirely."
+                  </p>
+                </div>
+                <div class="d-flex align-items-center pt-3 border-top mt-auto" style="border-color: #f1f5f9 !important;">
+                  <div class="hrg-author-avatar gradient-1 me-3">SD</div>
+                  <div>
+                    <div class="hrg-author-name">Sunita Deshmukh</div>
+                    <div class="hrg-author-role">Chief Human Resources Officer (CHRO)</div>
+                    <div class="hrg-author-company">
+                      <i class="fa-solid fa-circle-check text-success me-1"></i> Borgos Technologies
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Testimonial 2: VWork Solutions -->
+            <div class="hrg-carousel-item">
+              <div class="hrg-testimonial-card">
+                <div>
+                  <div class="d-flex justify-content-between align-items-center mb-3">
+                    <div class="hrg-client-logo-pill">
+                      <img src="images/clients/vwork.png" alt="VWork Solutions" class="hrg-client-img">
+                    </div>
+                    <div class="text-warning small" aria-label="5 out of 5 stars">
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                    </div>
+                  </div>
+                  <div class="mb-3">
+                    <span class="hrg-metric-pill emerald">
+                      <i class="fa-solid fa-rocket me-1"></i> 4x Faster Digital Onboarding
+                    </span>
+                  </div>
+                  <p class="hrg-quote-text">
+                    "New hire engagement starts the moment an offer letter is signed. HRGenX's automated pre-boarding portal allows candidates to complete digital signatures, document verification, and asset requests before day one. Our onboarding turnaround went from weeks of paper chasing to a flawless digital experience, boosting our 90-day new hire retention by 38%."
+                  </p>
+                </div>
+                <div class="d-flex align-items-center pt-3 border-top mt-auto" style="border-color: #f1f5f9 !important;">
+                  <div class="hrg-author-avatar gradient-2 me-3">KK</div>
+                  <div>
+                    <div class="hrg-author-name">Kavita Krishnan</div>
+                    <div class="hrg-author-role">Head of People &amp; Culture</div>
+                    <div class="hrg-author-company">
+                      <i class="fa-solid fa-circle-check text-success me-1"></i> VWork Solutions
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Testimonial 3: AntraHQ -->
+            <div class="hrg-carousel-item">
+              <div class="hrg-testimonial-card">
+                <div>
+                  <div class="d-flex justify-content-between align-items-center mb-3">
+                    <div class="hrg-client-logo-pill">
+                      <img src="images/clients/antrahq.png" alt="AntraHQ" class="hrg-client-img">
+                    </div>
+                    <div class="text-warning small" aria-label="5 out of 5 stars">
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                    </div>
+                  </div>
+                  <div class="mb-3">
+                    <span class="hrg-metric-pill cyan">
+                      <i class="fa-solid fa-bullseye me-1"></i> 85% Review Turnaround &amp; Alignment
+                    </span>
+                  </div>
+                  <p class="hrg-quote-text">
+                    "Annual appraisals used to be dreaded administrative marathons. With HRGenX, our performance reviews shifted to continuous check-ins, automated 360-degree feedback, and real-time OKR tracking. Managers complete reviews on time, employees have transparent career progression paths, and HR gets clear talent readiness heatmaps across departments."
+                  </p>
+                </div>
+                <div class="d-flex align-items-center pt-3 border-top mt-auto" style="border-color: #f1f5f9 !important;">
+                  <div class="hrg-author-avatar gradient-3 me-3">RN</div>
+                  <div>
+                    <div class="hrg-author-name">Rohan Nambiar</div>
+                    <div class="hrg-author-role">Director of Talent &amp; HR Operations</div>
+                    <div class="hrg-author-company">
+                      <i class="fa-solid fa-circle-check text-success me-1"></i> AntraHQ
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Testimonial 4: AppScaleX -->
+            <div class="hrg-carousel-item">
+              <div class="hrg-testimonial-card">
+                <div>
+                  <div class="d-flex justify-content-between align-items-center mb-3">
+                    <div class="hrg-client-logo-pill">
+                      <img src="images/clients/appscalex.png" alt="AppScaleX" class="hrg-client-img">
+                    </div>
+                    <div class="text-warning small" aria-label="5 out of 5 stars">
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                    </div>
+                  </div>
+                  <div class="mb-3">
+                    <span class="hrg-metric-pill blue">
+                      <i class="fa-solid fa-lightbulb me-1"></i> 92% Self-Service Portal Adoption
+                    </span>
+                  </div>
+                  <p class="hrg-quote-text">
+                    "Scaling a high-growth tech enterprise requires an HR system that doesn't slow people down. HRGenX's intuitive self-service portal, automated HR reminders, and mobile attendance empower our workforce to resolve leave, claims, and tax queries independently. It reduced repetitive HR helpdesk tickets by 65%, freeing our team to focus on strategic talent initiatives."
+                  </p>
+                </div>
+                <div class="d-flex align-items-center pt-3 border-top mt-auto" style="border-color: #f1f5f9 !important;">
+                  <div class="hrg-author-avatar gradient-4 me-3">MS</div>
+                  <div>
+                    <div class="hrg-author-name">Meera Subramanian</div>
+                    <div class="hrg-author-role">VP of Human Capital &amp; Experience</div>
+                    <div class="hrg-author-company">
+                      <i class="fa-solid fa-circle-check text-success me-1"></i> AppScaleX
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Testimonial 5: octoberai -->
+            <div class="hrg-carousel-item">
+              <div class="hrg-testimonial-card">
+                <div>
+                  <div class="d-flex justify-content-between align-items-center mb-3">
+                    <div class="hrg-client-logo-pill">
+                      <img src="images/clients/octoberai.png" alt="octoberai" class="hrg-client-img">
+                    </div>
+                    <div class="text-warning small" aria-label="5 out of 5 stars">
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                    </div>
+                  </div>
+                  <div class="mb-3">
+                    <span class="hrg-metric-pill amber">
+                      <i class="fa-solid fa-chart-line me-1"></i> 3x Better Retention Prediction with AI
+                    </span>
+                  </div>
+                  <p class="hrg-quote-text">
+                    "HRGenX's embedded AI analytics revolutionized our workforce planning. We can detect early attrition signals, burnout indicators, and compensation disparities months before they affect team morale. Having real-time organizational health intelligence on a single glass pane enables us to make proactive, data-backed talent decisions daily."
+                  </p>
+                </div>
+                <div class="d-flex align-items-center pt-3 border-top mt-auto" style="border-color: #f1f5f9 !important;">
+                  <div class="hrg-author-avatar gradient-5 me-3">VS</div>
+                  <div>
+                    <div class="hrg-author-name">Dr. Vikramaditya Sen</div>
+                    <div class="hrg-author-role">Chief People Officer (CPO)</div>
+                    <div class="hrg-author-company">
+                      <i class="fa-solid fa-circle-check text-success me-1"></i> octoberai
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- SET 3 (DUPLICATE FOR SEAMLESS INFINITE LOOP) -->
+            <!-- Testimonial 1: Borgos Technologies -->
+            <div class="hrg-carousel-item">
+              <div class="hrg-testimonial-card">
+                <div>
+                  <div class="d-flex justify-content-between align-items-center mb-3">
+                    <div class="hrg-client-logo-pill">
+                      <img src="images/clients/borgos.png" alt="Borgos Technologies" class="hrg-client-img">
+                    </div>
+                    <div class="text-warning small" aria-label="5 out of 5 stars">
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                    </div>
+                  </div>
+                  <div class="mb-3">
+                    <span class="hrg-metric-pill purple">
+                      <i class="fa-solid fa-bolt me-1"></i> 70% Faster Payroll &amp; Attendance Cycle
+                    </span>
+                  </div>
+                  <p class="hrg-quote-text">
+                    "HRGenX completely transformed our payroll and attendance operations. Processing monthly payroll for our 1,200+ distributed team used to take 5 full days of manual leave calculations, biometric syncing, and tax adjustments. With HRGenX's automated attendance-to-payroll pipeline, our entire cycle is completed error-free in just 3 hours. It has eliminated payroll grievances entirely."
+                  </p>
+                </div>
+                <div class="d-flex align-items-center pt-3 border-top mt-auto" style="border-color: #f1f5f9 !important;">
+                  <div class="hrg-author-avatar gradient-1 me-3">SD</div>
+                  <div>
+                    <div class="hrg-author-name">Sunita Deshmukh</div>
+                    <div class="hrg-author-role">Chief Human Resources Officer (CHRO)</div>
+                    <div class="hrg-author-company">
+                      <i class="fa-solid fa-circle-check text-success me-1"></i> Borgos Technologies
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Testimonial 2: VWork Solutions -->
+            <div class="hrg-carousel-item">
+              <div class="hrg-testimonial-card">
+                <div>
+                  <div class="d-flex justify-content-between align-items-center mb-3">
+                    <div class="hrg-client-logo-pill">
+                      <img src="images/clients/vwork.png" alt="VWork Solutions" class="hrg-client-img">
+                    </div>
+                    <div class="text-warning small" aria-label="5 out of 5 stars">
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                    </div>
+                  </div>
+                  <div class="mb-3">
+                    <span class="hrg-metric-pill emerald">
+                      <i class="fa-solid fa-rocket me-1"></i> 4x Faster Digital Onboarding
+                    </span>
+                  </div>
+                  <p class="hrg-quote-text">
+                    "New hire engagement starts the moment an offer letter is signed. HRGenX's automated pre-boarding portal allows candidates to complete digital signatures, document verification, and asset requests before day one. Our onboarding turnaround went from weeks of paper chasing to a flawless digital experience, boosting our 90-day new hire retention by 38%."
+                  </p>
+                </div>
+                <div class="d-flex align-items-center pt-3 border-top mt-auto" style="border-color: #f1f5f9 !important;">
+                  <div class="hrg-author-avatar gradient-2 me-3">KK</div>
+                  <div>
+                    <div class="hrg-author-name">Kavita Krishnan</div>
+                    <div class="hrg-author-role">Head of People &amp; Culture</div>
+                    <div class="hrg-author-company">
+                      <i class="fa-solid fa-circle-check text-success me-1"></i> VWork Solutions
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Testimonial 3: AntraHQ -->
+            <div class="hrg-carousel-item">
+              <div class="hrg-testimonial-card">
+                <div>
+                  <div class="d-flex justify-content-between align-items-center mb-3">
+                    <div class="hrg-client-logo-pill">
+                      <img src="images/clients/antrahq.png" alt="AntraHQ" class="hrg-client-img">
+                    </div>
+                    <div class="text-warning small" aria-label="5 out of 5 stars">
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                    </div>
+                  </div>
+                  <div class="mb-3">
+                    <span class="hrg-metric-pill cyan">
+                      <i class="fa-solid fa-bullseye me-1"></i> 85% Review Turnaround &amp; Alignment
+                    </span>
+                  </div>
+                  <p class="hrg-quote-text">
+                    "Annual appraisals used to be dreaded administrative marathons. With HRGenX, our performance reviews shifted to continuous check-ins, automated 360-degree feedback, and real-time OKR tracking. Managers complete reviews on time, employees have transparent career progression paths, and HR gets clear talent readiness heatmaps across departments."
+                  </p>
+                </div>
+                <div class="d-flex align-items-center pt-3 border-top mt-auto" style="border-color: #f1f5f9 !important;">
+                  <div class="hrg-author-avatar gradient-3 me-3">RN</div>
+                  <div>
+                    <div class="hrg-author-name">Rohan Nambiar</div>
+                    <div class="hrg-author-role">Director of Talent &amp; HR Operations</div>
+                    <div class="hrg-author-company">
+                      <i class="fa-solid fa-circle-check text-success me-1"></i> AntraHQ
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Testimonial 4: AppScaleX -->
+            <div class="hrg-carousel-item">
+              <div class="hrg-testimonial-card">
+                <div>
+                  <div class="d-flex justify-content-between align-items-center mb-3">
+                    <div class="hrg-client-logo-pill">
+                      <img src="images/clients/appscalex.png" alt="AppScaleX" class="hrg-client-img">
+                    </div>
+                    <div class="text-warning small" aria-label="5 out of 5 stars">
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                    </div>
+                  </div>
+                  <div class="mb-3">
+                    <span class="hrg-metric-pill blue">
+                      <i class="fa-solid fa-lightbulb me-1"></i> 92% Self-Service Portal Adoption
+                    </span>
+                  </div>
+                  <p class="hrg-quote-text">
+                    "Scaling a high-growth tech enterprise requires an HR system that doesn't slow people down. HRGenX's intuitive self-service portal, automated HR reminders, and mobile attendance empower our workforce to resolve leave, claims, and tax queries independently. It reduced repetitive HR helpdesk tickets by 65%, freeing our team to focus on strategic talent initiatives."
+                  </p>
+                </div>
+                <div class="d-flex align-items-center pt-3 border-top mt-auto" style="border-color: #f1f5f9 !important;">
+                  <div class="hrg-author-avatar gradient-4 me-3">MS</div>
+                  <div>
+                    <div class="hrg-author-name">Meera Subramanian</div>
+                    <div class="hrg-author-role">VP of Human Capital &amp; Experience</div>
+                    <div class="hrg-author-company">
+                      <i class="fa-solid fa-circle-check text-success me-1"></i> AppScaleX
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Testimonial 5: octoberai -->
+            <div class="hrg-carousel-item">
+              <div class="hrg-testimonial-card">
+                <div>
+                  <div class="d-flex justify-content-between align-items-center mb-3">
+                    <div class="hrg-client-logo-pill">
+                      <img src="images/clients/octoberai.png" alt="octoberai" class="hrg-client-img">
+                    </div>
+                    <div class="text-warning small" aria-label="5 out of 5 stars">
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                      <i class="fa-solid fa-star"></i>
+                    </div>
+                  </div>
+                  <div class="mb-3">
+                    <span class="hrg-metric-pill amber">
+                      <i class="fa-solid fa-chart-line me-1"></i> 3x Better Retention Prediction with AI
+                    </span>
+                  </div>
+                  <p class="hrg-quote-text">
+                    "HRGenX's embedded AI analytics revolutionized our workforce planning. We can detect early attrition signals, burnout indicators, and compensation disparities months before they affect team morale. Having real-time organizational health intelligence on a single glass pane enables us to make proactive, data-backed talent decisions daily."
+                  </p>
+                </div>
+                <div class="d-flex align-items-center pt-3 border-top mt-auto" style="border-color: #f1f5f9 !important;">
+                  <div class="hrg-author-avatar gradient-5 me-3">VS</div>
+                  <div>
+                    <div class="hrg-author-name">Dr. Vikramaditya Sen</div>
+                    <div class="hrg-author-role">Chief People Officer (CPO)</div>
+                    <div class="hrg-author-company">
+                      <i class="fa-solid fa-circle-check text-success me-1"></i> octoberai
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
         </div>
-        <div class="carousel-indicators">
-          <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="0" class="active"></button>
-          <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="1"></button>
-        </div>
+
+        <!-- Floating Right Arrow -->
+        <button type="button" class="hrg-float-arrow hrg-arrow-next" id="hrgTestimonialNext" aria-label="Next testimonial" title="Next testimonial">
+          <i class="fa-solid fa-chevron-right"></i>
+        </button>
       </div>
     </div>
   </section>
